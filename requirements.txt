@@ -1,0 +1,10 @@
+streamlit>=1.32.0
+yt-dlp>=2024.1.0
+pywhispercpp>=1.5.0
+python-dotenv>=1.0.0
+openai>=1.30.0
+google-generativeai>=0.8.0
+requests>=2.31.0
+
+# Optional: improves Facebook download success rate
+# curl-cffi>=0.6.0
